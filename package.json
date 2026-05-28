@@ -1,0 +1,29 @@
+{
+  "name": "@makepay/ecwid-lightspeed",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Ecwid/Lightspeed payment app source for MakePay hosted payment links.",
+  "license": "MIT",
+  "homepage": "https://github.com/makecryptoio/makepay-ecwid-lightspeed",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/makecryptoio/makepay-ecwid-lightspeed.git"
+  },
+  "scripts": {
+    "dev": "node src/app.js",
+    "start": "node src/app.js",
+    "test": "node --test",
+    "validate": "node scripts/validate.mjs && node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ecwid",
+    "lightspeed",
+    "makepay",
+    "payments",
+    "checkout"
+  ]
+}
+

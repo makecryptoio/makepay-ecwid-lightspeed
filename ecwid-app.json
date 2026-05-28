@@ -1,0 +1,14 @@
+{
+  "name": "MakePay for Ecwid by Lightspeed",
+  "paymentUrl": "https://your-app.example/ecwid/payment",
+  "requiredScopes": [
+    "add_payment_method",
+    "read_store_profile",
+    "read_orders",
+    "update_orders"
+  ],
+  "webhooks": {
+    "makepay": "https://your-app.example/webhooks/makepay"
+  }
+}
+
